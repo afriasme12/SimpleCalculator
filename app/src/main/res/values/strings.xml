@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Simple Calculator</string>
+    <string name="title_calculator">Simple Calculator</string>
+
+    <!-- Input Field Hints (Prompts) -->
+    <string name="hint_num1">Enter Number 1</string>
+    <string name="hint_num2">Enter Number 2</string>
+    <string name="hint_num3">Enter Number 3</string>
+
+    <!-- Answer Label -->
+    <string name="label_answer">Answer:</string>
+
+    <!-- Button Labels -->
+    <string name="btn_prd_avg">Prd/Avg</string>
+    <string name="btn_max">Max</string>
+    <string name="btn_min">Min</string>
+    <string name="btn_order">Order</string>
+
+    <!-- Error Message for empty input fields -->
+    <string name="error_missing_input">Please enter all three numbers.</string>
+</resources>

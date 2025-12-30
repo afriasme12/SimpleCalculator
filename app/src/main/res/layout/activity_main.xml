@@ -1,0 +1,118 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="20dp"
+    android:background="#E8EAF6"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/title_calculator"
+        android:textSize="28sp"
+        android:textColor="#3F51B5"
+        android:textAlignment="center"
+        android:paddingBottom="20dp"
+        android:textStyle="bold"
+        />
+
+    <EditText
+        android:id="@+id/edit_num1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_num1"
+        android:inputType="numberSigned"
+        android:minHeight="48dp"
+        android:padding="10dp"
+        android:layout_marginBottom="10dp"
+        />
+
+    <EditText
+        android:id="@+id/edit_num2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_num2"
+        android:inputType="numberSigned"
+        android:minHeight="48dp"
+        android:padding="10dp"
+        android:layout_marginBottom="10dp"
+        />
+
+    <EditText
+        android:id="@+id/edit_num3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="@string/hint_num3"
+        android:inputType="numberSigned"
+        android:minHeight="48dp"
+        android:padding="10dp"
+        android:layout_marginBottom="20dp"
+        />
+
+    <TextView
+        android:id="@+id/text_answer"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/label_answer"
+        android:textSize="22sp"
+        android:textColor="#000000"
+        android:background="#C5CAE9"
+        android:padding="15dp"
+        android:layout_marginBottom="20dp"
+        android:textStyle="italic"
+        />
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:weightSum="4"
+        >
+
+        <Button
+            android:id="@+id/btn_prd_avg"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/btn_prd_avg"
+            android:onClick="calculatePrdAvg"
+            android:layout_marginRight="5dp"
+            />
+
+        <Button
+            android:id="@+id/btn_max"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/btn_max"
+            android:onClick="calculateMax"
+            android:layout_marginRight="5dp"
+            />
+
+        <Button
+            android:id="@+id/btn_min"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/btn_min"
+            android:onClick="calculateMin"
+            android:layout_marginRight="5dp"
+            />
+
+        <Button
+            android:id="@+id/btn_order"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="@string/btn_order"
+            android:onClick="displayOrder"
+            />
+
+    </LinearLayout>
+</LinearLayout>
+
